@@ -7,7 +7,7 @@
         "--tls-ca-store",
         "system",
         "--directory",
-        "f:/Development/Copy app/tools/copyapp-db-mcp",
+        "tools/copyapp-db-mcp",
         "python",
         "server.py"
       ]
