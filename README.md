@@ -1,6 +1,6 @@
 # CopyApp (Windows App SDK 1.8 + WinUI 3 + MSIX)
 
-A minimalist native Windows utility that automatically copies selected text after a configurable delay, backed by a fast SQLite history database, strict exclusion rules, Whitelist/Blacklist app management, silent system tray autostart, a one-click MSIX GUI installer, 3-language live localization (**English**, **Deutsch**, **Русский**), and **Auto / Light / Dark** Fluent 2 themes.
+A minimalist native Windows utility that automatically copies selected text after a configurable delay, backed by a fast SQLite history database, strict exclusion rules, Whitelist/Blacklist app management, silent system tray autostart, a one-click MSIX GUI installer, 3-language live localization (**English**, **German**, and **Russian**), and **Auto / Light / Dark** Fluent 2 themes.
 
 ---
 
@@ -30,7 +30,7 @@ A minimalist native Windows utility that automatically copies selected text afte
    - Configurable history retention (`1`, `7`, `30`, `90`, `365` days, or keep forever) plus manual expired-item cleanup.
    - **Move...** button safely relocates `copyapp.db` to any user-chosen folder (`PRAGMA wal_checkpoint(TRUNCATE)`) and persists the new location permanently in `db_path.txt`.
 6. **3 Languages, Adaptive Themes & Built-In Reference**:
-   - Instant live switching between **English (`en-US`)**, **Deutsch (`de-DE`)**, and **Русский (`ru-RU`)** without restarting.
+   - Instant live switching between **English (`en-US`)**, **German (`de-DE`)**, and **Russian (`ru-RU`)** without restarting.
    - **Auto (Windows system) / Light / Dark** themes with Windows 11 `MicaBackdrop` and synchronized title bar buttons.
    - Built-in **About** page documenting all capabilities and every application setting in all three languages.
 7. **Project Agent Skills & Local SQLite MCP Server**:
