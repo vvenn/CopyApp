@@ -1,0 +1,4 @@
+{
+  "name": "copyapp-db-mcp",
+  "description": "Local SQLite MCP server for inspecting and managing the CopyApp clipboard history, app lists, and exclusion rules database."
+}

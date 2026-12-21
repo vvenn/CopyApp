@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+
+  <data name="App_Title" xml:space="preserve"><value>CopyApp</value></data>
+  <data name="App_Status_Active" xml:space="preserve"><value>Активно</value></data>
+  <data name="App_Status_Paused" xml:space="preserve"><value>Пауза</value></data>
+
+  <data name="Nav_History" xml:space="preserve"><value>История</value></data>
+  <data name="Nav_AppLists" xml:space="preserve"><value>Списки программ</value></data>
+  <data name="Nav_Exclusions" xml:space="preserve"><value>Исключения</value></data>
+  <data name="Nav_Settings" xml:space="preserve"><value>Настройки</value></data>
+  <data name="Nav_About" xml:space="preserve"><value>О программе</value></data>
+  <data name="Nav_Exit" xml:space="preserve"><value>Выход</value></data>
+
+  <data name="Tray_Tooltip_Active" xml:space="preserve"><value>CopyApp — Автокопирование активно</value></data>
+  <data name="Tray_Tooltip_Paused" xml:space="preserve"><value>CopyApp — Автокопирование на паузе</value></data>
+  <data name="Tray_RecentHeader" xml:space="preserve"><value>Последние копирования</value></data>
+  <data name="Tray_HistoryEmpty" xml:space="preserve"><value>История пуста</value></data>
+  <data name="Tray_AutoCopyEnabled" xml:space="preserve"><value>Автокопирование включено</value></data>
+  <data name="Tray_OpenApp" xml:space="preserve"><value>Открыть CopyApp</value></data>
+  <data name="Tray_Exit" xml:space="preserve"><value>Выход</value></data>
+
+  <data name="History_Title" xml:space="preserve"><value>История буфера обмена</value></data>
+  <data name="History_SearchPlaceholder" xml:space="preserve"><value>Поиск по тексту или программе...</value></data>
+  <data name="History_ClearAll" xml:space="preserve"><value>Очистить историю</value></data>
+  <data name="History_EmptyTitle" xml:space="preserve"><value>История пока пуста</value></data>
+  <data name="History_EmptySubtitle" xml:space="preserve"><value>Выделите текст в любой разрешённой программе для автоматического копирования.</value></data>
+  <data name="History_CopyButton" xml:space="preserve"><value>Копировать</value></data>
+  <data name="History_CopiedNotice" xml:space="preserve"><value>Скопировано в буфер обмена</value></data>
+  <data name="History_PinTooltip" xml:space="preserve"><value>Закрепить / Открепить</value></data>
+  <data name="History_DeleteTooltip" xml:space="preserve"><value>Удалить</value></data>
+  <data name="History_ClearDialogTitle" xml:space="preserve"><value>Очистить историю?</value></data>
+  <data name="History_ClearDialogContent" xml:space="preserve"><value>Все незакреплённые записи истории будут безвозвратно удалены.</value></data>
+  <data name="History_UnknownApp" xml:space="preserve"><value>Неизвестная программа</value></data>
+
+  <data name="AppLists_Title" xml:space="preserve"><value>White и Black листы</value></data>
+  <data name="AppLists_Subtitle" xml:space="preserve"><value>Установленные программы автоматически добавляются в White-лист. Black-лист всегда имеет приоритет.</value></data>
+  <data name="AppLists_WhitelistTab" xml:space="preserve"><value>White-лист</value></data>
+  <data name="AppLists_BlacklistTab" xml:space="preserve"><value>Black-лист</value></data>
+  <data name="AppLists_SearchPlaceholder" xml:space="preserve"><value>Фильтр по названию или процессу...</value></data>
+  <data name="AppLists_ScanButton" xml:space="preserve"><value>Сканировать программы ПК</value></data>
+  <data name="AppLists_AddButton" xml:space="preserve"><value>Добавить программу</value></data>
+  <data name="AppLists_MoveToBlacklist" xml:space="preserve"><value>В Black-лист</value></data>
+  <data name="AppLists_MoveToWhitelist" xml:space="preserve"><value>В White-лист</value></data>
+  <data name="AppLists_EmptyWhitelist" xml:space="preserve"><value>White-лист пуст</value></data>
+  <data name="AppLists_EmptyBlacklist" xml:space="preserve"><value>Black-лист пуст</value></data>
+  <data name="AppLists_AddDialogTitle" xml:space="preserve"><value>Добавить программу</value></data>
+  <data name="AppLists_ProcessNameLabel" xml:space="preserve"><value>Имя процесса (например, notepad.exe)</value></data>
+  <data name="AppLists_DisplayNameLabel" xml:space="preserve"><value>Отображаемое название</value></data>
+  <data name="AppLists_TargetListLabel" xml:space="preserve"><value>Список</value></data>
+  <data name="AppLists_ScanResult" xml:space="preserve"><value>Добавлено {0} новых программ в White-лист</value></data>
+
+  <data name="Exclusions_Title" xml:space="preserve"><value>Исключения</value></data>
+  <data name="Exclusions_Subtitle" xml:space="preserve"><value>Совпавший текст никогда не копируется и не сохраняется — без всяких «но».</value></data>
+  <data name="Exclusions_PasswordGuardTitle" xml:space="preserve"><value>Блокировать поля паролей</value></data>
+  <data name="Exclusions_PasswordGuardDesc" xml:space="preserve"><value>Автоматически игнорировать текст в полях паролей Windows через UI Automation.</value></data>
+  <data name="Exclusions_AddButton" xml:space="preserve"><value>Добавить исключение</value></data>
+  <data name="Exclusions_EmptyTitle" xml:space="preserve"><value>Правил исключений нет</value></data>
+  <data name="Exclusions_EmptySubtitle" xml:space="preserve"><value>Добавьте точные фразы, подстроки или регулярные выражения, которые никогда не должны копироваться.</value></data>
+  <data name="Exclusions_DialogTitle" xml:space="preserve"><value>Новое правило исключения</value></data>
+  <data name="Exclusions_NameLabel" xml:space="preserve"><value>Название правила</value></data>
+  <data name="Exclusions_PatternLabel" xml:space="preserve"><value>Текст или шаблон Regex</value></data>
+  <data name="Exclusions_MatchTypeLabel" xml:space="preserve"><value>Тип совпадения</value></data>
+  <data name="Exclusions_MatchContains" xml:space="preserve"><value>Содержит</value></data>
+  <data name="Exclusions_MatchExact" xml:space="preserve"><value>Точное совпадение</value></data>
+  <data name="Exclusions_MatchRegex" xml:space="preserve"><value>Регулярное выражение (Regex)</value></data>
+  <data name="Exclusions_CaseSensitive" xml:space="preserve"><value>Учитывать регистр</value></data>
+  <data name="Exclusions_InvalidRegex" xml:space="preserve"><value>Некорректное регулярное выражение</value></data>
+
+  <data name="Settings_Title" xml:space="preserve"><value>Настройки</value></data>
+  <data name="Settings_Section_AutoCopy" xml:space="preserve"><value>Автокопирование</value></data>
+  <data name="Settings_AutoCopyToggle" xml:space="preserve"><value>Включить автоматическое копирование при выделении текста</value></data>
+  <data name="Settings_DelayTitle" xml:space="preserve"><value>Задержка выделения</value></data>
+  <data name="Settings_DelayDesc" xml:space="preserve"><value>Пауза после выделения текста перед копированием ({0} мс)</value></data>
+  <data name="Settings_PolicyTitle" xml:space="preserve"><value>Политика списков программ</value></data>
+  <data name="Settings_PolicyWhitelistOnly" xml:space="preserve"><value>Только программы из White-листа (Black-лист приоритетнее)</value></data>
+  <data name="Settings_PolicyAllowExceptBlack" xml:space="preserve"><value>Разрешить все программы, кроме Black-листа</value></data>
+  <data name="Settings_TerminalGuardTitle" xml:space="preserve"><value>Защита терминалов (только UIA)</value></data>
+  <data name="Settings_TerminalGuardDesc" xml:space="preserve"><value>Не отправлять Ctrl+C в терминалы, чтобы не прерывать выполняемые команды.</value></data>
+
+  <data name="Settings_Section_History" xml:space="preserve"><value>История и база данных</value></data>
+  <data name="Settings_RetentionTitle" xml:space="preserve"><value>Срок хранения истории</value></data>
+  <data name="Settings_RetentionDesc" xml:space="preserve"><value>Устаревшие незакреплённые записи автоматически удаляются из SQLite.</value></data>
+  <data name="Settings_Retention_1Day" xml:space="preserve"><value>1 день</value></data>
+  <data name="Settings_Retention_7Days" xml:space="preserve"><value>7 дней</value></data>
+  <data name="Settings_Retention_30Days" xml:space="preserve"><value>30 дней</value></data>
+  <data name="Settings_Retention_90Days" xml:space="preserve"><value>90 дней</value></data>
+  <data name="Settings_Retention_365Days" xml:space="preserve"><value>365 дней</value></data>
+  <data name="Settings_Retention_Forever" xml:space="preserve"><value>Хранить бессрочно</value></data>
+  <data name="Settings_CleanupNow" xml:space="preserve"><value>Очистить устаревшие</value></data>
+  <data name="Settings_CleanupDone" xml:space="preserve"><value>Удалено устаревших записей: {0}</value></data>
+  <data name="Settings_DatabasePathLabel" xml:space="preserve"><value>Файл базы данных</value></data>
+  <data name="Settings_MoveDbButton" xml:space="preserve"><value>Переместить...</value></data>
+  <data name="Settings_MoveDbSuccess" xml:space="preserve"><value>База данных перемещена в {0}</value></data>
+  <data name="Settings_MoveDbSameFolder" xml:space="preserve"><value>База данных уже находится в этой папке</value></data>
+  <data name="Settings_MoveDbError" xml:space="preserve"><value>Не удалось переместить базу данных: {0}</value></data>
+
+  <data name="Settings_Section_Appearance" xml:space="preserve"><value>Внешний вид и язык</value></data>
+  <data name="Settings_ThemeTitle" xml:space="preserve"><value>Тема оформления</value></data>
+  <data name="Settings_Theme_System" xml:space="preserve"><value>Авто (как в Windows)</value></data>
+  <data name="Settings_Theme_Light" xml:space="preserve"><value>Светлая</value></data>
+  <data name="Settings_Theme_Dark" xml:space="preserve"><value>Тёмная</value></data>
+  <data name="Settings_LanguageTitle" xml:space="preserve"><value>Язык интерфейса</value></data>
+
+  <data name="Settings_Section_System" xml:space="preserve"><value>Автозапуск и трей</value></data>
+  <data name="Settings_StartupTitle" xml:space="preserve"><value>Запускать вместе с Windows</value></data>
+  <data name="Settings_StartupDesc" xml:space="preserve"><value>Автоматически запускать CopyApp в системном трее при входе в систему.</value></data>
+  <data name="Settings_StartMinimizedTitle" xml:space="preserve"><value>Запускать свёрнутым в трей</value></data>
+  <data name="Settings_CloseBehaviorNote" xml:space="preserve"><value>Кнопка закрытия сворачивает CopyApp в трей. Для полного выхода используйте пункт «Выход» в меню трея.</value></data>
+
+  <data name="Common_Add" xml:space="preserve"><value>Добавить</value></data>
+  <data name="Common_Cancel" xml:space="preserve"><value>Отмена</value></data>
+  <data name="Common_Confirm" xml:space="preserve"><value>Подтвердить</value></data>
+  <data name="Common_Delete" xml:space="preserve"><value>Удалить</value></data>
+
+  <data name="About_Title" xml:space="preserve"><value>О программе CopyApp</value></data>
+  <data name="About_Description" xml:space="preserve"><value>Минималистичная утилита для Windows, которая автоматически копирует выделенный текст после заданной задержки — со строгими исключениями, списками программ и быстрой историей в SQLite.</value></data>
+  <data name="About_FeaturesTitle" xml:space="preserve"><value>Основные возможности</value></data>
+  <data name="About_Feature1" xml:space="preserve"><value>Автоматическое копирование при выделении текста с настраиваемой задержкой (гибридный UI Automation и безопасный Ctrl+C).</value></data>
+  <data name="About_Feature2" xml:space="preserve"><value>Строгие правила исключений (точное совпадение, подстрока, Regex) и автоматическая блокировка полей паролей.</value></data>
+  <data name="About_Feature3" xml:space="preserve"><value>White-лист и Black-лист программ с автоматическим сканированием установленных приложений Windows.</value></data>
+  <data name="About_Feature4" xml:space="preserve"><value>История в SQLite с поиском, сроком хранения, переносом файла базы в любую папку и 5 последними записями в меню трея.</value></data>
+  <data name="About_Feature5" xml:space="preserve"><value>Мгновенное переключение языков (English, Deutsch, Русский) и тем (Авто / Светлая / Тёмная) в стиле Windows 11 Mica.</value></data>
+  <data name="About_SettingsGuideTitle" xml:space="preserve"><value>Подробное описание всех настроек</value></data>
+  <data name="About_SettingsGuide_AutoCopy" xml:space="preserve"><value>Автокопирование и задержка (150–3000 мс): включает копирование после выделения мышью или клавиатурой; «Защита терминалов» использует в консолях только UI Automation, чтобы Ctrl+C не прерывал выполняемые команды.</value></data>
+  <data name="About_SettingsGuide_Lists" xml:space="preserve"><value>Политика списков (White и Black лист): установленные на ПК программы автоматически попадают в White-лист; можно выбрать режим «Только White-лист» или «Все, кроме Black-листа»; Black-лист всегда имеет наивысший приоритет.</value></data>
+  <data name="About_SettingsGuide_Exclusions" xml:space="preserve"><value>Исключения и защита паролей: автоматически блокирует поля паролей Windows и никогда не копирует текст по правилам «Точное совпадение», «Содержит» или Regex (с учётом или без учёта регистра), восстанавливая буфер при fallback-захвате.</value></data>
+  <data name="About_SettingsGuide_History" xml:space="preserve"><value>Срок хранения и перенос БД: задаёт период хранения незакреплённых записей (1, 7, 30, 90, 365 дней или бессрочно), ручную очистку и кнопку «Переместить…» для постоянного переноса copyapp.db в любую папку; в меню трея всегда доступны 5 последних записей.</value></data>
+  <data name="About_SettingsGuide_Appearance" xml:space="preserve"><value>Внешний вид и язык: мгновенное переключение тем «Авто (как в Windows) / Светлая / Тёмная» и языков «English / Deutsch / Русский» без перезапуска.</value></data>
+  <data name="About_SettingsGuide_System" xml:space="preserve"><value>Автозапуск и трей: управляет автостартом с Windows и запуском сразу свёрнутым в трей без показа окна; кнопка «×» сворачивает в трей, а «Выход» в меню или трее полностью закрывает программу.</value></data>
+  <data name="About_UsageTitle" xml:space="preserve"><value>Подсказка</value></data>
+  <data name="About_UsageDesc" xml:space="preserve"><value>Кнопка закрытия окна (×) сворачивает CopyApp в системный трей, чтобы автокопирование продолжало работать в фоне. Для полного выхода нажмите «Выход» в боковом меню или в контекстном меню трея.</value></data>
+  <data name="About_TechTitle" xml:space="preserve"><value>Платформа и хранилище</value></data>
+  <data name="About_TechStack" xml:space="preserve"><value>Windows App SDK 1.8 • WinUI 3 • .NET 8 • MSIX • SQLite (WAL + FTS5)</value></data>
+</root>

@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "copyapp-db": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--tls-ca-store",
+        "system",
+        "--directory",
+        "f:/Development/Copy app/tools/copyapp-db-mcp",
+        "python",
+        "server.py"
+      ]
+    }
+  }
+}

@@ -1,0 +1,29 @@
+# Build outputs
+bin/
+obj/
+AppPackages/
+BundleArtifacts/
+artifacts/
+*.msix
+*.appx
+*.cer
+*.pfx
+
+# IDE & OS
+.vs/
+.vscode/
+*.user
+*.suo
+Thumbs.db
+.DS_Store
+
+# Python / MCP
+tools/copyapp-db-mcp/.venv/
+tools/copyapp-db-mcp/__pycache__/
+tools/copyapp-db-mcp/.pytest_cache/
+*.pyc
+
+# Local dev database
+*.db
+*.db-wal
+*.db-shm

@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+
+  <data name="App_Title" xml:space="preserve"><value>CopyApp</value></data>
+  <data name="App_Status_Active" xml:space="preserve"><value>Aktiv</value></data>
+  <data name="App_Status_Paused" xml:space="preserve"><value>Pausiert</value></data>
+
+  <data name="Nav_History" xml:space="preserve"><value>Verlauf</value></data>
+  <data name="Nav_AppLists" xml:space="preserve"><value>App-Listen</value></data>
+  <data name="Nav_Exclusions" xml:space="preserve"><value>Ausnahmen</value></data>
+  <data name="Nav_Settings" xml:space="preserve"><value>Einstellungen</value></data>
+  <data name="Nav_About" xml:space="preserve"><value>Über CopyApp</value></data>
+  <data name="Nav_Exit" xml:space="preserve"><value>Beenden</value></data>
+
+  <data name="Tray_Tooltip_Active" xml:space="preserve"><value>CopyApp — Automatisches Kopieren aktiv</value></data>
+  <data name="Tray_Tooltip_Paused" xml:space="preserve"><value>CopyApp — Automatisches Kopieren pausiert</value></data>
+  <data name="Tray_RecentHeader" xml:space="preserve"><value>Letzte Einträge</value></data>
+  <data name="Tray_HistoryEmpty" xml:space="preserve"><value>Verlauf ist leer</value></data>
+  <data name="Tray_AutoCopyEnabled" xml:space="preserve"><value>Automatisches Kopieren aktiviert</value></data>
+  <data name="Tray_OpenApp" xml:space="preserve"><value>CopyApp öffnen</value></data>
+  <data name="Tray_Exit" xml:space="preserve"><value>Beenden</value></data>
+
+  <data name="History_Title" xml:space="preserve"><value>Zwischenablage-Verlauf</value></data>
+  <data name="History_SearchPlaceholder" xml:space="preserve"><value>Kopierten Text oder App suchen...</value></data>
+  <data name="History_ClearAll" xml:space="preserve"><value>Verlauf leeren</value></data>
+  <data name="History_EmptyTitle" xml:space="preserve"><value>Noch kein Verlauf</value></data>
+  <data name="History_EmptySubtitle" xml:space="preserve"><value>Markieren Sie Text in einer erlaubten App, um ihn automatisch zu kopieren.</value></data>
+  <data name="History_CopyButton" xml:space="preserve"><value>Kopieren</value></data>
+  <data name="History_CopiedNotice" xml:space="preserve"><value>In die Zwischenablage kopiert</value></data>
+  <data name="History_PinTooltip" xml:space="preserve"><value>Anheften / Lösen</value></data>
+  <data name="History_DeleteTooltip" xml:space="preserve"><value>Löschen</value></data>
+  <data name="History_ClearDialogTitle" xml:space="preserve"><value>Verlauf leeren?</value></data>
+  <data name="History_ClearDialogContent" xml:space="preserve"><value>Alle nicht angehefteten Verlaufseinträge werden dauerhaft gelöscht.</value></data>
+  <data name="History_UnknownApp" xml:space="preserve"><value>Unbekannte App</value></data>
+
+  <data name="AppLists_Title" xml:space="preserve"><value>White- &amp; Blacklist</value></data>
+  <data name="AppLists_Subtitle" xml:space="preserve"><value>Installierte Programme werden automatisch zur Whitelist hinzugefügt. Die Blacklist hat immer Vorrang.</value></data>
+  <data name="AppLists_WhitelistTab" xml:space="preserve"><value>Whitelist</value></data>
+  <data name="AppLists_BlacklistTab" xml:space="preserve"><value>Blacklist</value></data>
+  <data name="AppLists_SearchPlaceholder" xml:space="preserve"><value>Apps nach Name oder Prozess filtern...</value></data>
+  <data name="AppLists_ScanButton" xml:space="preserve"><value>PC-Apps scannen</value></data>
+  <data name="AppLists_AddButton" xml:space="preserve"><value>App hinzufügen</value></data>
+  <data name="AppLists_MoveToBlacklist" xml:space="preserve"><value>Zur Blacklist</value></data>
+  <data name="AppLists_MoveToWhitelist" xml:space="preserve"><value>Zur Whitelist</value></data>
+  <data name="AppLists_EmptyWhitelist" xml:space="preserve"><value>Keine Apps in der Whitelist</value></data>
+  <data name="AppLists_EmptyBlacklist" xml:space="preserve"><value>Keine Apps in der Blacklist</value></data>
+  <data name="AppLists_AddDialogTitle" xml:space="preserve"><value>Anwendung hinzufügen</value></data>
+  <data name="AppLists_ProcessNameLabel" xml:space="preserve"><value>Prozessname (z. B. notepad.exe)</value></data>
+  <data name="AppLists_DisplayNameLabel" xml:space="preserve"><value>Anzeigename</value></data>
+  <data name="AppLists_TargetListLabel" xml:space="preserve"><value>Zielliste</value></data>
+  <data name="AppLists_ScanResult" xml:space="preserve"><value>{0} neue Apps zur Whitelist hinzugefügt</value></data>
+
+  <data name="Exclusions_Title" xml:space="preserve"><value>Ausnahmen</value></data>
+  <data name="Exclusions_Subtitle" xml:space="preserve"><value>Übereinstimmender Text wird niemals kopiert oder gespeichert — ohne Wenn und Aber.</value></data>
+  <data name="Exclusions_PasswordGuardTitle" xml:space="preserve"><value>Passwortfelder blockieren</value></data>
+  <data name="Exclusions_PasswordGuardDesc" xml:space="preserve"><value>Text in Windows-Passwortfeldern automatisch per UI Automation ignorieren.</value></data>
+  <data name="Exclusions_AddButton" xml:space="preserve"><value>Ausnahme hinzufügen</value></data>
+  <data name="Exclusions_EmptyTitle" xml:space="preserve"><value>Keine Ausnahmeregeln</value></data>
+  <data name="Exclusions_EmptySubtitle" xml:space="preserve"><value>Fügen Sie exakte Wörter, Teilzeichenketten oder Regex-Muster hinzu, die nie kopiert werden sollen.</value></data>
+  <data name="Exclusions_DialogTitle" xml:space="preserve"><value>Neue Ausnahmeregel</value></data>
+  <data name="Exclusions_NameLabel" xml:space="preserve"><value>Regelname</value></data>
+  <data name="Exclusions_PatternLabel" xml:space="preserve"><value>Text oder Regex-Muster</value></data>
+  <data name="Exclusions_MatchTypeLabel" xml:space="preserve"><value>Vergleichsmodus</value></data>
+  <data name="Exclusions_MatchContains" xml:space="preserve"><value>Enthält</value></data>
+  <data name="Exclusions_MatchExact" xml:space="preserve"><value>Exakte Übereinstimmung</value></data>
+  <data name="Exclusions_MatchRegex" xml:space="preserve"><value>Regulärer Ausdruck (Regex)</value></data>
+  <data name="Exclusions_CaseSensitive" xml:space="preserve"><value>Groß-/Kleinschreibung beachten</value></data>
+  <data name="Exclusions_InvalidRegex" xml:space="preserve"><value>Ungültiger regulärer Ausdruck</value></data>
+
+  <data name="Settings_Title" xml:space="preserve"><value>Einstellungen</value></data>
+  <data name="Settings_Section_AutoCopy" xml:space="preserve"><value>Automatisches Kopieren</value></data>
+  <data name="Settings_AutoCopyToggle" xml:space="preserve"><value>Automatisches Kopieren bei Textauswahl aktivieren</value></data>
+  <data name="Settings_DelayTitle" xml:space="preserve"><value>Auswahlverzögerung</value></data>
+  <data name="Settings_DelayDesc" xml:space="preserve"><value>Wartezeit nach der Textauswahl vor dem Kopieren ({0} ms)</value></data>
+  <data name="Settings_PolicyTitle" xml:space="preserve"><value>App-Listen-Richtlinie</value></data>
+  <data name="Settings_PolicyWhitelistOnly" xml:space="preserve"><value>Nur Whitelist-Apps (Blacklist hat Vorrang)</value></data>
+  <data name="Settings_PolicyAllowExceptBlack" xml:space="preserve"><value>Alle Apps außer Blacklist erlauben</value></data>
+  <data name="Settings_TerminalGuardTitle" xml:space="preserve"><value>Terminal-Schutz (nur UIA)</value></data>
+  <data name="Settings_TerminalGuardDesc" xml:space="preserve"><value>Kein Strg+C an Terminals senden, um laufende Befehle nicht abzubrechen.</value></data>
+
+  <data name="Settings_Section_History" xml:space="preserve"><value>Verlauf &amp; Datenbank</value></data>
+  <data name="Settings_RetentionTitle" xml:space="preserve"><value>Verlauf aufbewahren für</value></data>
+  <data name="Settings_RetentionDesc" xml:space="preserve"><value>Ältere nicht angeheftete Einträge werden automatisch aus SQLite gelöscht.</value></data>
+  <data name="Settings_Retention_1Day" xml:space="preserve"><value>1 Tag</value></data>
+  <data name="Settings_Retention_7Days" xml:space="preserve"><value>7 Tage</value></data>
+  <data name="Settings_Retention_30Days" xml:space="preserve"><value>30 Tage</value></data>
+  <data name="Settings_Retention_90Days" xml:space="preserve"><value>90 Tage</value></data>
+  <data name="Settings_Retention_365Days" xml:space="preserve"><value>365 Tage</value></data>
+  <data name="Settings_Retention_Forever" xml:space="preserve"><value>Dauerhaft behalten</value></data>
+  <data name="Settings_CleanupNow" xml:space="preserve"><value>Abgelaufene jetzt löschen</value></data>
+  <data name="Settings_CleanupDone" xml:space="preserve"><value>{0} abgelaufene Einträge entfernt</value></data>
+  <data name="Settings_DatabasePathLabel" xml:space="preserve"><value>Datenbankdatei</value></data>
+  <data name="Settings_MoveDbButton" xml:space="preserve"><value>Verschieben...</value></data>
+  <data name="Settings_MoveDbSuccess" xml:space="preserve"><value>Datenbank verschoben nach {0}</value></data>
+  <data name="Settings_MoveDbSameFolder" xml:space="preserve"><value>Die Datenbank befindet sich bereits in diesem Ordner</value></data>
+  <data name="Settings_MoveDbError" xml:space="preserve"><value>Datenbank konnte nicht verschoben werden: {0}</value></data>
+
+  <data name="Settings_Section_Appearance" xml:space="preserve"><value>Design &amp; Sprache</value></data>
+  <data name="Settings_ThemeTitle" xml:space="preserve"><value>Design</value></data>
+  <data name="Settings_Theme_System" xml:space="preserve"><value>Automatisch (Windows-System)</value></data>
+  <data name="Settings_Theme_Light" xml:space="preserve"><value>Hell</value></data>
+  <data name="Settings_Theme_Dark" xml:space="preserve"><value>Dunkel</value></data>
+  <data name="Settings_LanguageTitle" xml:space="preserve"><value>Sprache</value></data>
+
+  <data name="Settings_Section_System" xml:space="preserve"><value>Autostart &amp; Infobereich</value></data>
+  <data name="Settings_StartupTitle" xml:space="preserve"><value>Mit Windows starten</value></data>
+  <data name="Settings_StartupDesc" xml:space="preserve"><value>CopyApp bei der Anmeldung automatisch im Infobereich starten.</value></data>
+  <data name="Settings_StartMinimizedTitle" xml:space="preserve"><value>Minimiert im Infobereich starten</value></data>
+  <data name="Settings_CloseBehaviorNote" xml:space="preserve"><value>Schließen des Fensters minimiert CopyApp in den Infobereich. Zum Beenden „Beenden“ im Tray-Menü wählen.</value></data>
+
+  <data name="Common_Add" xml:space="preserve"><value>Hinzufügen</value></data>
+  <data name="Common_Cancel" xml:space="preserve"><value>Abbrechen</value></data>
+  <data name="Common_Confirm" xml:space="preserve"><value>Bestätigen</value></data>
+  <data name="Common_Delete" xml:space="preserve"><value>Löschen</value></data>
+
+  <data name="About_Title" xml:space="preserve"><value>Über CopyApp</value></data>
+  <data name="About_Description" xml:space="preserve"><value>Minimalistisches Windows-Tool, das markierten Text nach einer einstellbaren Verzögerung automatisch kopiert — mit strikten Ausnahmen, App-Listen und schnellem SQLite-Verlauf.</value></data>
+  <data name="About_FeaturesTitle" xml:space="preserve"><value>Hauptfunktionen</value></data>
+  <data name="About_Feature1" xml:space="preserve"><value>Automatisches Kopieren bei Textauswahl mit einstellbarer Verzögerung (hybride UI Automation und sicherer Strg+C-Fallback).</value></data>
+  <data name="About_Feature2" xml:space="preserve"><value>Strikte Ausnahmeregeln (exakter Text, Teilzeichenkette, Regex) sowie automatischer Schutz für Passwortfelder.</value></data>
+  <data name="About_Feature3" xml:space="preserve"><value>Whitelist- und Blacklist-Verwaltung mit automatischer Erkennung installierter Windows-Programme.</value></data>
+  <data name="About_Feature4" xml:space="preserve"><value>SQLite-Verlauf mit Suche, Aufbewahrungsdauer, verschiebbarem Datenbankordner und den letzten 5 Einträgen im Tray-Menü.</value></data>
+  <data name="About_Feature5" xml:space="preserve"><value>Sofortiger Wechsel zwischen Englisch, Deutsch und Russisch sowie Design-Modi Automatisch / Hell / Dunkel (Windows 11 Mica).</value></data>
+  <data name="About_SettingsGuideTitle" xml:space="preserve"><value>Übersicht aller Einstellungen</value></data>
+  <data name="About_SettingsGuide_AutoCopy" xml:space="preserve"><value>Automatisches Kopieren &amp; Verzögerung (150–3000 ms): aktiviert das Kopieren nach Maus- oder Tastaturauswahl; der Terminal-Schutz nutzt dort nur UI Automation, damit Strg+C keine laufenden Befehle abbricht.</value></data>
+  <data name="About_SettingsGuide_Lists" xml:space="preserve"><value>App-Listen-Richtlinie (White- &amp; Blacklist): installierte PC-Programme werden automatisch zur Whitelist hinzugefügt; wählbar zwischen „Nur Whitelist“ und „Alle außer Blacklist“; die Blacklist hat immer Vorrang.</value></data>
+  <data name="About_SettingsGuide_Exclusions" xml:space="preserve"><value>Ausnahmen &amp; Passwortschutz: blockiert Windows-Passwortfelder automatisch und kopiert niemals Text, der auf Exakt-, Enthält- oder Regex-Regeln zutrifft (inkl. optionaler Groß-/Kleinschreibung).</value></data>
+  <data name="About_SettingsGuide_History" xml:space="preserve"><value>Verlaufsdauer &amp; Datenbank verschieben: Aufbewahrungszeit für nicht angeheftete Einträge (1, 7, 30, 90, 365 Tage oder dauerhaft), manuelle Bereinigung sowie „Verschieben…“ zum dauerhaften Verlegen von copyapp.db; das Tray-Menü zeigt stets die letzten 5 Einträge.</value></data>
+  <data name="About_SettingsGuide_Appearance" xml:space="preserve"><value>Design &amp; Sprache: sofortiges Umschalten zwischen Automatisch (System), Hell und Dunkel sowie Englisch, Deutsch und Russisch ohne Neustart.</value></data>
+  <data name="About_SettingsGuide_System" xml:space="preserve"><value>Autostart &amp; Infobereich: steuert „Mit Windows starten“ und „Minimiert im Infobereich starten“, sodass CopyApp lautlos im Tray startet; „×“ minimiert in den Tray, „Beenden“ schließt die App vollständig.</value></data>
+  <data name="About_UsageTitle" xml:space="preserve"><value>Hinweise</value></data>
+  <data name="About_UsageDesc" xml:space="preserve"><value>Ein Klick auf das Schließen-Symbol (×) minimiert CopyApp in den Infobereich, damit das automatische Kopieren im Hintergrund weiterläuft. Zum vollständigen Beenden wählen Sie „Beenden“ im Seitenmenü oder im Tray-Menü.</value></data>
+  <data name="About_TechTitle" xml:space="preserve"><value>Plattform &amp; Speicher</value></data>
+  <data name="About_TechStack" xml:space="preserve"><value>Windows App SDK 1.8 • WinUI 3 • .NET 8 • MSIX • SQLite (WAL + FTS5)</value></data>
+</root>

@@ -1,0 +1,16 @@
+[project]
+name = "copyapp-db-mcp"
+version = "1.0.0"
+description = "Local SQLite MCP server for CopyApp clipboard history, app lists, exclusions, and settings."
+requires-python = ">=3.11"
+dependencies = [
+    "mcp>=1.6.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
