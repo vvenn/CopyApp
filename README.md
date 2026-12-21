@@ -1,85 +1,91 @@
 # CopyApp (Windows App SDK 1.8 + WinUI 3 + MSIX)
 
-Минималистичное нативное Windows-приложение для автоматического копирования выделенного текста с историей в SQLite, строгими исключениями, White/Black-листами приложений, тихим автозапуском в системный трей, графическим установщиком MSIX, поддержкой 3 языков (**English**, **Deutsch**, **Русский**) и темами оформления (**Авто / Светлая / Тёмная**).
+A minimalist native Windows utility that automatically copies selected text after a configurable delay, backed by a fast SQLite history database, strict exclusion rules, Whitelist/Blacklist app management, silent system tray autostart, a one-click MSIX GUI installer, 3-language live localization (**English**, **Deutsch**, **Русский**), and **Auto / Light / Dark** Fluent 2 themes.
 
 ---
 
-## Возможности
+## Features
 
-1. **Автокопирование выделенного текста с задержкой**:
-   - Глобальные низкоуровневые хуки (`WH_MOUSE_LL`, `WH_KEYBOARD_LL`) отслеживают выделение мышью (перетаскивание, двойной/тройной клик) и клавиатурой (`Shift` + навигация, `Ctrl+A`).
-   - Настраиваемая задержка перед копированием (`150–3000 мс`, по умолчанию `500 мс`).
-   - Гибридный захват: сначала Windows UI Automation (`TextPattern.GetSelection()`), при необходимости — безопасный `Ctrl+C` fallback.
-   - Встроенная защита терминалов (`WindowsTerminal`, `cmd`, `powershell`, `pwsh` и др.) — только UIA, без отправки `Ctrl+C`, чтобы не прерывать выполняемые команды.
-2. **Строгие исключения («без всяких но»)**:
-   - Автоматическая блокировка полей паролей Windows (`UIA.IsPassword`).
-   - Пользовательские правила исключений: **Точное совпадение**, **Содержит**, **Регулярное выражение (Regex)** с опцией учёта регистра и мгновенной валидацией.
-   - При срабатывании исключения на fallback-захвате буфер обмена мгновенно восстанавливается, а запись не попадает в базу.
-3. **White-лист и Black-лист приложений**:
-   - При первом запуске программа автоматически сканирует установленные приложения Windows (реестр Uninstall, ярлыки «Пуск», MSIX/Store пакеты, запущенные GUI-процессы) и добавляет их в **White-лист**.
-   - **Black-лист** всегда имеет наивысший приоритет.
-   - Переключаемая политика для неизвестных программ: *«Только White-лист»* (по умолчанию) или *«Все программы, кроме Black-листа»*.
-4. **Тихий автозапуск, системный трей и единственный экземпляр**:
-   - Авторан через нативный MSIX `StartupTask` (`CopyAppStartupTask`).
-   - Запуск сразу свёрнутым в системный трей без показа главного окна.
-   - Защита от повторного запуска (`AppInstance`): повторное открытие ярлыка выводит уже работающее окно из трея.
-   - Кнопка `×` сворачивает окно в трей; полный выход доступен в боковом меню приложения (**Выход**) и в контекстном меню трея.
-5. **База данных SQLite, перенос файла и 5 последних записей в трее**:
-   - SQLite в режиме `WAL` + `FTS5` (быстрый поиск по тексту и приложению, дедупликация, закрепление записей).
-   - Контекстное меню иконки трея всегда показывает **5 последних скопированных записей** (укороченный однострочный предпросмотр — клик копирует полный текст).
-   - Настраиваемый срок хранения истории (`1`, `7`, `30`, `90`, `365` дней или бессрочно) + ручная очистка устаревших записей.
-   - Кнопка **«Переместить…»** переносит `copyapp.db` в любую выбранную пользователем папку (с `PRAGMA wal_checkpoint(TRUNCATE)`) и постоянно сохраняет новый путь в `db_path.txt`.
-6. **3 языка и 3 режима темы оформления**:
-   - Мгновенное переключение **English (`en-US`) / Deutsch (`de-DE`) / Русский (`ru-RU`)** без перезапуска.
-   - Темы **Авто (как в Windows) / Светлая / Тёмная** с Windows 11 `MicaBackdrop` и синхронизацией системного заголовка.
-   - Встроенный раздел **«О программе»** с полным описанием всех возможностей и настроек на всех трёх языках.
-7. **Проектные скилы и локальный MCP-сервер для SQLite БД**:
-   - Проектные скилы в `.agents/skills/`: `winui3-msix-dev`, `winui3-localization`, `sqlite-history-db`, `windows-selection-hooks`.
-   - Локальный Python MCP-сервер в `tools/copyapp-db-mcp/` (подключён через `.agents/plugins/copyapp-db-mcp/` и `.mcp.json`), автоматически обнаруживающий активный `copyapp.db` (в том числе после переноса через `db_path.txt`).
+1. **Automatic Copy on Text Selection**:
+   - Global low-level hooks (`WH_MOUSE_LL`, `WH_KEYBOARD_LL`) detect mouse drag, double/triple-click, and keyboard selections (`Shift` + navigation, `Ctrl+A`).
+   - Configurable selection delay (`150–3000 ms`, default `500 ms`).
+   - Hybrid capture pipeline: tries Windows UI Automation (`TextPattern.GetSelection()`) first, with a safe `Ctrl+C` fallback when needed.
+   - Built-in terminal safety (`WindowsTerminal`, `cmd`, `powershell`, `pwsh`, etc.) uses UI Automation only so `Ctrl+C` never interrupts running shell commands.
+2. **Strict Exclusions ("No Exceptions")**:
+   - Automatically blocks Windows password input fields via UI Automation (`UIA.IsPassword`).
+   - User-defined exclusion rules: **Exact match**, **Contains**, and **Regular expression (Regex)** with optional case sensitivity and live regex validation.
+   - If fallback capture hits an exclusion rule, the previous clipboard content is immediately restored and nothing is saved to SQLite.
+3. **Whitelist & Blacklist App Management**:
+   - Automatically scans installed Windows applications on first launch (Uninstall registry keys, Start Menu shortcuts, MSIX/Store packages, and running GUI processes) and populates the **Whitelist**.
+   - **Blacklist** always takes top priority over Whitelist.
+   - Switchable policy for unknown apps: **Whitelist only** (default) or **Allow all apps except Blacklist**.
+4. **Silent Autostart, System Tray & Single Instance**:
+   - Native Windows startup registration via MSIX `StartupTask` (`CopyAppStartupTask`).
+   - Starts minimized directly into the system tray without flashing or showing the main window.
+   - Single-instance enforcement (`AppInstance`): launching the app while it is already running brings up the existing window from the tray.
+   - Closing the window (`×`) minimizes to the system tray; full quit is available from both the sidebar **Exit** item and the system tray context menu.
+5. **SQLite History, Database Relocation & Tray Quick-Pick**:
+   - SQLite in `WAL` mode with `FTS5` search, deduplication, and item pinning.
+   - The system tray context menu always shows the **last 5 copied items** as compact single-line previews (clicking any entry copies the full text back to the clipboard).
+   - Configurable history retention (`1`, `7`, `30`, `90`, `365` days, or keep forever) plus manual expired-item cleanup.
+   - **Move...** button safely relocates `copyapp.db` to any user-chosen folder (`PRAGMA wal_checkpoint(TRUNCATE)`) and persists the new location permanently in `db_path.txt`.
+6. **3 Languages, Adaptive Themes & Built-In Reference**:
+   - Instant live switching between **English (`en-US`)**, **Deutsch (`de-DE`)**, and **Русский (`ru-RU`)** without restarting.
+   - **Auto (Windows system) / Light / Dark** themes with Windows 11 `MicaBackdrop` and synchronized title bar buttons.
+   - Built-in **About** page documenting all capabilities and every application setting in all three languages.
+7. **Project Agent Skills & Local SQLite MCP Server**:
+   - Project skills in `.agents/skills/`: `winui3-msix-dev`, `winui3-localization`, `sqlite-history-db`, and `windows-selection-hooks`.
+   - Local Python SQLite MCP server in `tools/copyapp-db-mcp/` (registered via `.agents/plugins/copyapp-db-mcp/` and `.mcp.json`), automatically discovering the active `copyapp.db` (including relocated paths via `db_path.txt`).
 
 ---
 
-## Структура проекта
+## Project Structure
 
 ```text
 CopyApp.sln
 ├── src/
-│   ├── CopyApp.Core/           # Чистая бизнес-логика, SQLite репозитории, политики, TTL
-│   └── CopyApp/                # WinUI 3 + Windows App SDK 1.8 приложение, Win32 хуки, трей, MSIX
+│   ├── CopyApp.Core/           # Core business logic, SQLite repositories, evaluators, TTL retention
+│   └── CopyApp/                # WinUI 3 + Windows App SDK 1.8 app, Win32 hooks, tray, MSIX manifest
 ├── tests/
-│   └── CopyApp.Tests/          # 17 xUnit-тестов (ядро, SQLite, перенос БД, паритет EN/DE/RU)
+│   └── CopyApp.Tests/          # 17 xUnit tests (core, SQLite, DB relocation, EN/DE/RU parity)
 ├── scripts/
-│   ├── build-msix.ps1          # Сборка self-contained MSIX + слияние WinRT + 5-летняя подпись
-│   ├── Install-CopyApp.cmd     # Запуск графического установщика в один клик
-│   └── Install-CopyApp.ps1     # GUI/CLI установщик (Install / Repair / Uninstall)
+│   ├── build-msix.ps1          # Self-contained MSIX build, WinRT manifest merge, 5-year dev signing
+│   ├── Install-CopyApp.cmd     # One-click launcher for the GUI MSIX installer
+│   └── Install-CopyApp.ps1     # GUI & CLI installer (Install / Repair / Uninstall)
 ├── tools/
-│   └── copyapp-db-mcp/         # Локальный SQLite MCP-сервер (Python 3.13 + uv + pytest)
+│   └── copyapp-db-mcp/         # Local SQLite MCP server (Python 3.13 + uv + pytest)
 ├── .agents/
-│   ├── skills/                 # 4 проектных скила
-│   └── plugins/copyapp-db-mcp/ # Регистрация проектного MCP-плагина
-└── .mcp.json                   # Стандартный MCP-конфиг в корне проекта
+│   ├── skills/                 # 4 project-scoped agent skills
+│   └── plugins/copyapp-db-mcp/ # Antigravity plugin config for the local DB MCP server
+└── .mcp.json                   # Standard workspace MCP server configuration
 ```
 
 ---
 
-## Сборка, тестирование и упаковка MSIX
+## Build, Test & MSIX Packaging
 
-Требования: Windows 10/11 (x64), `.NET 8 SDK`, Windows 10/11 SDK (`makeappx.exe`, `signtool.exe`), `uv` (для MCP-сервера).
+### Prerequisites
+- Windows 10/11 (`x64` or `ARM64`)
+- `.NET 8 SDK`
+- Windows 10/11 SDK (`makeappx.exe`, `signtool.exe`)
+- `uv` (optional, for running the local SQLite MCP server and its Python tests)
+
+### Commands
 
 ```powershell
-# 1. Тесты ядра, SQLite и паритета локализации (EN/DE/RU)
+# 1. Run core, SQLite, and 3-language localization parity tests
 dotnet test tests/CopyApp.Tests/CopyApp.Tests.csproj -c Release
 
-# 2. Тесты локального MCP-сервера SQLite
+# 2. Run local SQLite MCP server tests
 uv run --tls-ca-store system --directory tools/copyapp-db-mcp pytest -v
 
-# 3. Сборка, упаковка и подпись MSIX (сертификат действителен 5 лет)
+# 3. Build, package, and sign the self-contained MSIX (5-year dev certificate)
 pwsh -File scripts/build-msix.ps1 -Configuration Release -Platform x64
 ```
 
-### Установка на Windows
+### Installing on Windows
 
-После выполнения `scripts/build-msix.ps1` в папке `artifacts/msix/` создаётся готовый комплект:
-- **`Install-CopyApp.cmd`** — графический установщик с кнопками **Install**, **Repair** (с сохранением БД `copyapp.db` и `db_path.txt`) и **Uninstall** (с опцией удаления сертификата `CopyAppDev`).
-- **`CopyApp_1.0.0.0_x64.msix`** — self-contained подписанный пакет MSIX.
-- **`CopyAppDev.cer`** — локальный сертификат подписи (срок действия 5 лет).
+Running `scripts/build-msix.ps1` generates a ready-to-install bundle in `artifacts/msix/`:
+- **`Install-CopyApp.cmd`** — opens the GUI installer with **Install**, **Repair** (preserves `copyapp.db` and `db_path.txt`), and **Uninstall** (with an option to remove the `CopyAppDev` certificate).
+- **`CopyApp_1.0.0.0_x64.msix`** — signed self-contained WinUI 3 MSIX package.
+- **`CopyAppDev.cer`** — local development signing certificate (valid for 5 years).
